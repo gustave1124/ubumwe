@@ -1,0 +1,1 @@
+<template><div class='container'><div class='card'><h2>About</h2><p>We offer quality service.</p></div></div></template>

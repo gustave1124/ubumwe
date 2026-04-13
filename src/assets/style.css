@@ -1,0 +1,16 @@
+
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:Segoe UI;background:#f4f6f8;color:#333;}
+.container{width:90%;max-width:1100px;margin:auto;padding:20px;}
+header{background:linear-gradient(to right,#2c3e50,#34495e);color:white;padding:20px;}
+nav{display:flex;justify-content:center;gap:20px;}
+nav a{text-decoration:none;color:#ecf0f1;font-weight:bold;}
+nav a:hover{color:#1abc9c;}
+.hero{background:url('https://images.unsplash.com/photo-1566073771259-6a8506099945') center/cover;height:300px;display:flex;align-items:center;justify-content:center;color:white;}
+.hero h2{background:rgba(0,0,0,0.5);padding:10px 20px;}
+.card{background:white;padding:20px;margin-top:20px;border-radius:10px;box-shadow:0 4px 10px rgba(0,0,0,0.1);}
+button{background:#1abc9c;color:white;padding:10px;border:none;border-radius:5px;cursor:pointer;}
+button:hover{background:#16a085;}
+input{width:100%;padding:10px;margin:10px 0;border:1px solid #ccc;border-radius:5px;}
+footer{background:#2c3e50;color:white;padding:20px;text-align:center;margin-top:40px;}
+footer a{color:#1abc9c;}
